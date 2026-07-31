@@ -3,7 +3,6 @@ import cv2
 class Camera:
     def __init__(self, camera_index=0):
         self.camera = cv2.VideoCapture(camera_index)
-        print("Opened:", self.camera.isOpened())
 
     def read_frame(self):
         ret, frame = self.camera.read()

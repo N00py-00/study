@@ -4,7 +4,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
 from lib.camera import Camera
-# from lib.yolo import Yolo
+from lib.yolo import Yolo
 
 class Main:
     def __init__(self):
